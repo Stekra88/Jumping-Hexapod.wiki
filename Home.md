@@ -6,6 +6,8 @@ Tento dokument slouží jako záznam výzkumu a vývoje (R&D) pro návrh dynamic
 
 ## Výzkum mechaniky a aktuátorů
 
+### Podrobnosti a aktuální fáze [zde](https://github.com/Stekra88/Jumping-Hexapod/wiki/Fyzika-a-mechanika-capstan-p%C5%99evodu)
+
 * **Klouby a převody:** Pro osy odrazu (Pitch) teoreticky zkoumáme využití lankového převodu (Capstan drive). Jeho hlavní výhodou pro náš výzkum je absence pasivního tření a vůle, což by mělo poskytnout zpětnou poddajnost nezbytnou pro bezpečné tlumení dopadů. Planetové převodovky zvažujeme nasadit pouze pro osu zatáčení (Yaw), kde nehrozí rázové zničení ozubení.
 
 
