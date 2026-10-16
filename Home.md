@@ -1,2 +1,2 @@
-Fáze 1: 
-##První část [zde na wiki](https://github.com/Stekra88/Jumping-Hexapod/wiki/Fáze-1-%7C-část-1:-Research-of-drives)
+# Fáze 1: 
+## První část: [zde na wiki](https://github.com/Stekra88/Jumping-Hexapod/wiki/Fáze-1-%7C-část-1:-Research-of-drives)
