@@ -1,1 +1,1 @@
--
+Fáze 1: [zde na wiki](https://github.com/Stekra88/Jumping-Hexapod/wiki/Fáze-1:-Research)
