@@ -9,7 +9,7 @@ Tuto fázi rozdělíme do dvou částí dle rozměrů robota:
 1. **Varianta A (Malý hexapod):** Váha $\le 1,5\text{ kg}$, rozpětí $\sim 40\text{ cm}$, segmenty $L \approx 7\text{ cm}$. Architektura: **2x Capstan** (kyčel i koleno).
 2. **Varianta B (Velký hexapod):** Váha $\le 5,0\text{ kg}$, rozpětí $\sim 80\text{ cm}$, segmenty $L \approx 15\text{ cm}$. Architektura: **QDD (kyčel) + Capstan (koleno)**.
 
-Oba návrhy následně můžeme otestovat v simulaci v MuJoCo, která rozhodne o finální realizaci. 
+Oba návrhy následně můžeme otestovat v simulaci v MuJoCo, která by mohla pomoct rozhodnout o finální realizaci. 
 
 ---
 
@@ -40,13 +40,11 @@ Geometrické vazby pro obě varianty:
 * **Relativní cíl skoku (3x výška robota):** Chceme, aby se robot v nejvyšším bodě letu dostal na **trojnásobek své maximální stojné výšky** ($H_{total} = 3 \cdot H_{liftoff}$). Samotný čistý výskok vzduchem po odlepení nohou ($\Delta h$) tedy musí činit **dvojnásobek této výšky**:
   $$\Delta h = 2 \cdot H_{liftoff} = 2 \cdot (1,8 L) = \mathbf{3,6 L}$$
 
-* **Odvození potřebného přetížení:**
-  Hodnota 6G vyplývá ze zákona zachování energie ($W_{odraz} = E_{p, let}$). 
-  Dráha odrazu ze dřepu je $\Delta z_{push} \approx 1,5 L$, zatímco požadovaný čistý výskok ve vzduchu je dvojnásobný ($\Delta h = 3 L$). Aby robot na poloviční dráze odrazu nabral energii pro dvojnásobný let, musí vyvinout průměrné čisté zrychlení:
-  $$a_{net} = g \cdot \frac{\Delta h}{\Delta z_{push}} = g \cdot \frac{3 L}{1,5 L} = 2g$$
-  Po přičtení gravitace ($1g$ pro udržení vlastní váhy) musí nohy po celou dráhu odrazu vyvíjet **průměrnou sílu $3G$**. Protože síla během odrazu není konstantní (klesá s rostoucími otáčkami motoru kvůli Back-EMF a změně páky) a v reálném systému dochází ke ztrátám, odpovídá průměrnému tahu $3G$ **špičkové (peak) přetížení na počátku odrazu přibližně $6G$** (faktor špičky a ztrát $\approx 2\times$).
+**Cílové špičkové přetížení (6G jako návrhová jistota):** 
+  Teoretické minimum pro odlepení a skok leží kolem **3G** (1G překonání gravitace + 2G čistá akcelerace), v reálném světě část výkonu sežere tření v ložiskách, pokles napětí na baterii při proudové špičce, pokles momentu motoru s rostoucími otáčkami a další... 
+  Abychom měli jistotu, že robot reálně vyskočí na cílových **3G až 4G**, naddimenzujeme hardware na špičkovou odrazovou sílu **6G**. V řídicím softwaru (přes proudový limit driveru) můžeme tuto sílu kdykoliv snadno snížit, opačně by to ale u poddimenzovaného motoru nešlo.
 
-Z těchto pravidel plynou 4 základní rovnice pro dimenzování pohonu (při požadovaném špičkovém přetížení **6G** během Fáze 2 a rozložení váhy na $N = 6$ nohou):
+Z těchto pravidel plynou 4 věci pro dimenzování pohonu:
 
 1. **Špičková vertikální síla na jednu nohu ($F_{leg}$):**
    $$F_{leg} = \frac{m \cdot 6g}{6} = m \cdot g$$
@@ -110,7 +108,7 @@ Koncept velkého robota, který v kyčli využívá hotový průmyslový QDD akt
 
 ## 4. Souhrnné porovnání obou asymptot
 
-| Parametr | Varianta A: Malý ($\le 1,5\text{ kg}$) | Varianta B: Velký ($\le 5,0\text{ kg}$) | Fyzikální souvislost |
+| Parametr | Varianta A: Malý ($\le 1,5\text{ kg}$) | Varianta B: Velký ($\le 5,0\text{ kg}$) |
 | :--- | :--- | :--- | :--- |
 | **Koncepce převodů (Kyčel / Koleno)** | **Capstan / Capstan** | **QDD / Capstan** | 
 | **Celkové rozpětí / Segmenty ($L$)** | ~40 cm / **7 + 7 cm** | ~80 cm / **15 + 15 cm** | 
