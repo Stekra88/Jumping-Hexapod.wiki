@@ -1,3 +1,5 @@
+🟡 WORK IN PROGRESS
+
 # Fáze 1.3: Geometrie končetiny, hmotnostní model a teoretické výpočty
 
 Geometrii nohy a výpočty výkonu řešíme současně, protože délka segmentů určuje jak páku působící na kloub, tak dráhu, na které může robot před odlepením zrychlovat. 
