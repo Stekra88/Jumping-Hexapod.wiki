@@ -29,7 +29,10 @@ Pro dosažení maximální výšky skoku při zachování pavoučího postoje (s
    Trup dosahuje nejvyššího bodu kontaktu se zemí a nohy jsou téměř propnuté pod tělem. 
 ---
 
-## 2. Univerzální fyzikální model
+## 2. Model
+
+❕❕ výpočty jsou pouze jako odhady, nejdeme prozatím do hloubky ❕❕
+
 
 Geometrické vazby pro obě varianty:
 * **Symetrie končetiny:** Stehno (femur) a lýtko (tibia) mají stejnou délku: $L_f = L_t = L$.
