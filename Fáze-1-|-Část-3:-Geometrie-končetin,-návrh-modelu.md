@@ -119,10 +119,11 @@ Koncept velkého robota, který v kyčli využívá hotový průmyslový QDD akt
 | **Max. rychlost ve Fázi 3 ($\omega_{max}$)** | **31,7 rad/s (303 RPM)** | **21,7 rad/s (207 RPM)** |
 | **Špičkový výkon na kloub ($P_{peak}$)** | $\le 32,7\text{ W}$ | $\le 160\text{ W}$ | 
 | **Kandidáti pohonů** | Dronové motory + 3D tisk + moteus | RobStride / Unitree / MyActuator + Capstan | 
+| **Cenový odhad** | ~3k / kloub | 4k capstan + 6k komerční QDD (bez dopravy) |
 
 ---
 
-## Další postup: Přenos obou variant do simulace
+## Další postup: Přenos obou variant do simulace (pravděpodobně)
 
 V této fázi **neděláme finální rozhodnutí**. Obě varianty převedeme do simulačního prostředí **MuJoCo** (případně proženeme optimalizací v MATLABu), kde je porovnáme.
 
