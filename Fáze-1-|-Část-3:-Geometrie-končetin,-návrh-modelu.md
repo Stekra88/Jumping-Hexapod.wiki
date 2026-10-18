@@ -13,6 +13,8 @@ Oba návrhy následně můžeme otestovat v simulaci v MuJoCo, která rozhodne o
 
 ---
 
+❕❕ výpočty jsou pouze jako odhady, nejdeme prozatím do hloubky ❕❕
+
 ## 1. Kinematika a 3 fáze odrazu (Countermovement Jump)
 
 Pro dosažení maximální výšky skoku při zachování pavoučího postoje (sprawling stance) nemůže robot skákat z běžného stoje. Odraz jsme proto rozdělili do tří fází:
