@@ -3,3 +3,6 @@
 **Rešerše převodů**  [zde na wiki](https://github.com/Stekra88/Jumping-Hexapod/wiki/Fáze-1-%7C-Část-1:-Rešerše-převodů-pro-odrazové-klouby)
 ## - Druhá část: 
 **Rešerše robotů**  [zde na wiki](https://github.com/Stekra88/Jumping-Hexapod/wiki/F%C3%A1ze-1-%7C-%C4%8C%C3%A1st-2:-Re%C5%A1er%C5%A1e-existuj%C3%ADc%C3%ADch-robot%C5%AF)
+## - Třetí část: 
+**Geometrie končetin a hmotnostní model**  [zde na wiki](https://github.com/Stekra88/Jumping-Hexapod/wiki/F%C3%A1ze-1-%7C-%C4%8C%C3%A1st-3:-Geometrie-kon%C4%8Detin,-n%C3%A1vrh-modelu)
+
