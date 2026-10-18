@@ -106,10 +106,10 @@ Koncept velkého robota, který v kyčli využívá hotový průmyslový QDD akt
 
 ---
 
-## 4. Souhrnné porovnání obou asymptot
+## 4. Souhrnné porovnání obou návrhů
 
 | Parametr | Varianta A: Malý ($\le 1,5\text{ kg}$) | Varianta B: Velký ($\le 5,0\text{ kg}$) |
-| :--- | :--- | :--- | :--- |
+| :--- | :--- | :--- |
 | **Koncepce převodů (Kyčel / Koleno)** | **Capstan / Capstan** | **QDD / Capstan** | 
 | **Celkové rozpětí / Segmenty ($L$)** | ~40 cm / **7 + 7 cm** | ~80 cm / **15 + 15 cm** | 
 | **Dráha odrazu (Fáze 1 $\rightarrow$ Fáze 3)** | **12,6 cm** | **27,0 cm** | 
