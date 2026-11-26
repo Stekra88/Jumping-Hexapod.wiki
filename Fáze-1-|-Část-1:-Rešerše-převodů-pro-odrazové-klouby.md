@@ -29,3 +29,6 @@ Místo klasických zubů používá excentrickou vačku a válečky. Spojením s
 ## 3. Planetová převodovka (pro kontext)
 * **Váha a materiály:** Malá a poměrně lehká, ale vyžaduje kovová ozubená kola.
 * **Tlumení dopadu:** Zuby do sebe narážejí natvrdo. Při skocích a dopadech by mohlo dojít k vylomení zubů. Hodí se proto asi jen na první kloub u těla (osa Z – zatáčení do stran), který při skoku nedostává přímé rány.
+
+# Damaio 4310
+Více o tomto pohonu [zde](https://github.com/Stekra88/Jumping-Hexapod/wiki/N%C3%A1vrh-testu-Damaio-J4310-jako-aktu%C3%A1tor)
