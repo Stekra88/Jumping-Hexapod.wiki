@@ -1,5 +1,5 @@
 # Aktuální informace k projektu:
-## Hexapod Arachnid Dampening Repulsion - H.A.D.R.
+_Hexapod Arachnid Dampening Repulsion - H.A.D.R._
 ### Cíl projektu a zakotvené hodnoty
 - Doskok do výšky  3*h_r 
 - Váha okolo 2.5 kg pro testovací rig 2 nohou
