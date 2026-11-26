@@ -1,3 +1,19 @@
+# Aktuální informace k projektu:
+## Hexapod Arachnid Dampening Repulsion - H.A.D.R.
+### Cíl projektu a zakotvené hodnoty
+- Doskok do výšky  3*h_r 
+- Váha okolo 2.5 kg pro testovací rig 2 nohou
+- Postup vývoje: 
+1. dopad 
+2. odraz 
+3. let
+
+---
+_h_r = výška robota_
+
+***
+
+
 # Fáze 1: 
 ## - První část: 
 **Rešerše převodů**  [zde na wiki](https://github.com/Stekra88/Jumping-Hexapod/wiki/Fáze-1-%7C-Část-1:-Rešerše-převodů-pro-odrazové-klouby)
@@ -6,3 +22,5 @@
 ## - Třetí část: 
 **Geometrie končetin a hmotnostní model**  [zde na wiki](https://github.com/Stekra88/Jumping-Hexapod/wiki/F%C3%A1ze-1-%7C-%C4%8C%C3%A1st-3:-Geometrie-kon%C4%8Detin,-n%C3%A1vrh-modelu)
 
+# Fáze 2:
+W.I.P. 
