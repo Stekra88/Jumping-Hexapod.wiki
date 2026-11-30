@@ -4,9 +4,9 @@ _Hexapod Arachnid Dampening Repulsion - H.A.D.R._
 - Doskok do výšky  3*h_r 
 - Váha okolo 2.5 kg pro testovací rig 2 nohou
 - Postup vývoje: 
-1. dopad 
-2. odraz 
-3. let
+🟡 1. dopad 
+🔴 2. odraz 
+🔴 3. let
 
 ---
 _h_r = výška robota_
