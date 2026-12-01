@@ -23,4 +23,4 @@ _h_r = výška robota_
 **Geometrie končetin a hmotnostní model**  [zde na wiki](https://github.com/Stekra88/Jumping-Hexapod/wiki/F%C3%A1ze-1-%7C-%C4%8C%C3%A1st-3:-Geometrie-kon%C4%8Detin,-n%C3%A1vrh-modelu)
 
 # Fáze 2:
-W.I.P. 
+[zde na wiki](https://github.com/Stekra88/Jumping-Hexapod/wiki/Experiment-DAMIAO-DM%E2%80%90J4310%E2%80%902EC-V1.2) 
