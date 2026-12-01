@@ -35,8 +35,10 @@ V průběhu celého testu ukládáme v každém kroku výšku trupu $Z$, rychlos
 
 ---
 ## 3. Naměřené grafy ze simulace
-![Průběh pádového testu – s lankovým převodem do kolene](images/drop_test_results_c_on.png)
-![Průběh pádového testu – bez lankového převodu do kolene](images/drop_test_results_c_off.png)
+
+| ![Průběh pádového testu – s lankovým převodem do kolene](https://github.com/Stekra88/Jumping-Hexapod/blob/main/images/drop_test_results_c_on.png) | ![Průběh pádového testu – bez lankového převodu do kolene](https://github.com/Stekra88/Jumping-Hexapod/blob/main/images/drop_test_results_c_off.png) |
+| :---: | :---: |
+| *Průběh pádového testu – s lankovým převodem do kolene* | *Průběh pádového testu – bez lankového převodu do kolene* |
 
 **Popis jednotlivých grafů:**
 1. **Výška trupu $Z$ a rychlost pádu $V_z$ (1. graf):** Zobrazuje volný pád z výšky `0,65 m`, okamžik dotyku se zemí a následné zbrzdění trupu nad červenou přerušovanou čárou (`0,04 m`), která označuje kolizi s podlahou.
