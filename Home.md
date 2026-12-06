@@ -1,4 +1,5 @@
 # Aktuální informace k projektu:
+last update - [zde na wiki](https://github.com/Stekra88/Jumping-Hexapod/wiki/Experiment-DAMIAO-DM%E2%80%90J4310%E2%80%902EC-V1.2) 
 _Hexapod Arachnid Dampening Repulsion - H.A.D.R._
 ### Cíl projektu a zakotvené hodnoty
 - Doskok do výšky  3*h_r 
