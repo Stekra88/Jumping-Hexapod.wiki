@@ -2,7 +2,7 @@
 
 Kompaktní, rázově odolný kolenní kloub navržený pro M-konfiguraci nohy skákajícího hexapoda. Konstrukce spojuje pohon **DAMIAO DM-J4310-2EC V1.2 (48 V)** s dvojicí **16mm karbonových trubek** pomocí dělených sedlových objímek (split clamps) a zadního opěrného ložiska.
 
-<img width="1500" height="950" alt="knee_joint_exploded" src="https://github.com/user-attachments/assets/30a04551-83fe-4c3f-9a48-8e1956b1e5c9" />
+<img width="900" height="650" alt="knee_joint_exploded" src="https://github.com/user-attachments/assets/30a04551-83fe-4c3f-9a48-8e1956b1e5c9" />
 Sestava kolenního kloubu
 
 ---
