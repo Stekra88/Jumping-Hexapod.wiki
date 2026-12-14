@@ -1,6 +1,6 @@
 # Aktuální informace k projektu:
-last update - [zde na wiki](https://github.com/Stekra88/Jumping-Hexapod/wiki/Experiment-DAMIAO-DM%E2%80%90J4310%E2%80%902EC-V1.2) 
-TEST AKTUÁTORŮ DAMAIO
+last update - [zde na wiki](https://github.com/Stekra88/Jumping-Hexapod/wiki/Kolenn%C3%AD-kloub-pro-DAMIAO-DM%E2%80%90J4310%E2%80%902EC-V1.2-(48-V)) 
+WIP - CAD návrh kloubu
 
 _Hexapod Arachnid Dampening Repulsion - H.A.D.R._
 ### Cíl projektu a zakotvené hodnoty
